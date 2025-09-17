@@ -1,0 +1,2 @@
+# Standards
+ISO 27001, NIST CSF, PCI-DSS, GDPR.
